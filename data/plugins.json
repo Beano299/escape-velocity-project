@@ -77,8 +77,10 @@
       "file_size_bytes": null,
       "sha256": null,
       "licence": null,
-      "redistribution_permission": "unverified",
-      "publication_status": "listing-only"
+      "redistribution_permission": "prohibited",
+      "publication_status": "listing-only",
+      "permission_note": "Author explicitly prohibits uploading this file to other sites under any circumstances. Link to the original Nexus Mods page only.",
+      "permission_source_url": "https://www.nexusmods.com/escapevelocitynova/mods/12"
     },
     {
       "id": "brave-new-void",
@@ -96,8 +98,10 @@
       "file_size_bytes": null,
       "sha256": null,
       "licence": null,
-      "redistribution_permission": "unverified",
-      "publication_status": "listing-only"
+      "redistribution_permission": "verified",
+      "publication_status": "listing-only",
+      "permission_note": "Nexus Mods file permissions explicitly allow uploading this file to other sites provided drfiveminusminus is credited as creator. Preserve the page's listed contributor credits, including SharkyNebula and the EV Override team.",
+      "permission_source_url": "https://www.nexusmods.com/escapevelocitynova/mods/9"
     },
     {
       "id": "the-frozen-heart",
@@ -479,7 +483,9 @@
       "sha256": null,
       "licence": null,
       "redistribution_permission": "unverified",
-      "publication_status": "listing-only"
+      "publication_status": "listing-only",
+      "permission_note": "Uploader permits re-upload with credit to Coraxus and UE Patriot, but the page says some included assets belong to other authors and require separate permission. Keep listing-only until those asset rights are resolved.",
+      "permission_source_url": "https://www.nexusmods.com/escapevelocitynova/mods/7"
     }
   ]
 }
