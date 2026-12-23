@@ -14,6 +14,12 @@
     while(n>=1024 && i<3){n/=1024;i++;}
     return (i ? n.toFixed(1) : n) + ' ' + units[i];
   };
+  const coverArt = {
+    revolution: 'assets/plugin-revolution.svg',
+    'clavius-and-beyond': 'assets/plugin-clavius.svg',
+    'evo-expanded': 'assets/plugin-evo-expanded.svg',
+    'brave-new-void': 'assets/plugin-brave-new-void.svg'
+  };
   function card(p, index) {
     const allowed = p.redistribution_permission === 'verified' &&
       p.publication_status === 'download-available' && /^https:\/\//i.test(p.download_url || '');
@@ -27,7 +33,7 @@
     const checksum = allowed && p.sha256 ? '<p class="plugin-checksum"><strong>SHA-256</strong><code>'+esc(p.sha256)+'</code></p>' : '';
     const file = allowed && p.file_name ? '<p class="plugin-file">'+esc(p.file_name)+(p.file_size_bytes ? ' · '+size(p.file_size_bytes) : '')+'</p>' : '';
     return '<article class="plugin-card" data-game="'+esc(p.game)+'" data-search="'+esc([p.name,p.description,p.author,p.version,compat].join(' '))+'">' +
-      '<div class="plugin-art"><span class="plugin-index">EVP / '+String(index+1).padStart(3,'0')+'</span><div class="plugin-orb"></div><span class="plugin-art-label">'+game+' UNIVERSE</span></div>' +
+      '<div class="plugin-art">'+(coverArt[p.id] ? '<img class="plugin-cover" src="'+coverArt[p.id]+'" alt="'+esc(p.name)+' cover artwork" loading="lazy">' : '<div class="plugin-orb"></div>')+'<span class="plugin-index">EVP / '+String(index+1).padStart(3,'0')+'</span><span class="plugin-art-label">'+game+' UNIVERSE</span></div>' +
       '<div class="plugin-details"><div class="plugin-meta"><span class="tag">'+game+' PLUG-IN</span><span class="availability">'+(allowed?'DOWNLOAD VERIFIED':'LISTING ONLY')+'</span></div>' +
       '<h3>'+esc(p.name)+'</h3><p>'+esc(p.description)+'</p><dl><div><dt>COMPATIBILITY</dt><dd>'+esc(compat)+'</dd></div></dl>' +
       (p.version ? '<p class="plugin-file">VERSION '+esc(p.version)+'</p>' : '') +
