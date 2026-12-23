@@ -1,0 +1,85 @@
+name: Plug-in suggestion
+description: Suggest an Escape Velocity plug-in for the community catalogue.
+title: "[Plug-in suggestion]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping expand the archive. Suggestions are reviewed manually. Do not attach files or include commercial game data, executables, or artwork.
+  - type: input
+    id: plugin_name
+    attributes:
+      label: Plug-in name
+      placeholder: Name of the plug-in
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game does it support?
+      options:
+        - Escape Velocity Classic
+        - EV Override
+        - EV Nova
+        - Multiple games / port
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author / creator
+      placeholder: Name or team
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: Version number, if known
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it add?
+      description: Include notable features and known compatibility requirements or conflicts.
+      placeholder: A short, factual description…
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Author or source page URL
+      description: Prefer an official or author-maintained page.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: submitter_role
+    attributes:
+      label: Your connection to this plug-in
+      options:
+        - I am the author / rights holder
+        - I am sharing a public source listing
+        - I am a community member
+        - Other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: redistribution
+    attributes:
+      label: Redistribution permission (optional)
+      description: If you propose hosting a downloadable copy, explain who granted permission and link to evidence. A claim alone is not treated as verification.
+      placeholder: Permission details and evidence URL, if available…
+    validations:
+      required: false
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Submission acknowledgement
+      options:
+        - label: I understand this is a suggestion only, will be reviewed manually, and does not grant redistribution rights or cause files to be published.
+          required: true
+        - label: I have not attached or included commercial game files, executables, or material I do not have rights to share.
+          required: true
