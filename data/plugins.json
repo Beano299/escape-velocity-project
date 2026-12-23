@@ -60,6 +60,432 @@
       "licence": null,
       "redistribution_permission": "unverified",
       "publication_status": "listing-only"
+    },
+    {
+      "id": "plugpack",
+      "name": "PlugPack",
+      "game": "nova",
+      "version": "v1",
+      "author": "Anarath",
+      "description": "A modular EV Nova expansion comprising 12 plug-ins for outfits, ships, starting options, missions, ship variants, visual enhancements, in-game technical information and a player-owned shipyard. Requires EV Nova Community Edition r4 or later.",
+      "compatibility": [
+        "EV Nova Community Edition r4 or later"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/12",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "prohibited",
+      "publication_status": "listing-only",
+      "permission_note": "Author explicitly prohibits uploading this file to other sites under any circumstances. Link to the original Nexus Mods page only.",
+      "permission_source_url": "https://www.nexusmods.com/escapevelocitynova/mods/12"
+    },
+    {
+      "id": "brave-new-void",
+      "name": "Brave New Void",
+      "game": "nova",
+      "version": "1.1",
+      "author": "drfiveminusminus",
+      "description": "A major EV Nova expansion and rework with balance changes, bug fixes, new ships, missions, outfits, locations, factions and side storylines.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/9",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "verified",
+      "publication_status": "listing-only",
+      "permission_note": "Nexus Mods file permissions explicitly allow uploading this file to other sites provided drfiveminusminus is credited as creator. Preserve the page's listed contributor credits, including SharkyNebula and the EV Override team.",
+      "permission_source_url": "https://www.nexusmods.com/escapevelocitynova/mods/9"
+    },
+    {
+      "id": "the-frozen-heart",
+      "name": "The Frozen Heart",
+      "game": "nova",
+      "version": null,
+      "author": "Martin Turner",
+      "description": "A classic adventure originally made for the Escape Velocity series and ported to the Nova engine. The maintained EV Stuff page notes a later update with minor fixes.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "femme-fatale",
+      "name": "Femme Fatale",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A sequel to The Frozen Heart, ported to the Nova engine. The maintained EV Stuff page records its initial release in April 2025.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "evo-extras",
+      "name": "EVO Extras",
+      "game": "override",
+      "version": null,
+      "author": null,
+      "description": "A collection of five small plug-ins for EV Override for Nova. The maintained EV Stuff page records an update to match EVO changes in January 2023.",
+      "compatibility": [
+        "EV Override for Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "evo-facelift",
+      "name": "EVO Facelift",
+      "game": "override",
+      "version": "1.0.7",
+      "author": "Tim Morgan",
+      "description": "A graphical facelift for EV Override for Nova. The maintained EV Stuff page records an update to match EVO changes in January 2023.",
+      "compatibility": [
+        "EV Override for Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "cold-fusion-for-nova",
+      "name": "Cold Fusion for Nova",
+      "game": "override",
+      "version": "1.0.1",
+      "author": "Dreamwave Studios; ported to the Nova engine by Dr. Trowel",
+      "description": "A graphics replacement for EV Override, ported to the Nova engine. The maintained EV Stuff page records a minor-improvements release in October 2009.",
+      "compatibility": [
+        "EV Override for Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "dodge-that",
+      "name": "Dodge That",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A small EV Nova plug-in built around dodging a torpedo; the author-maintained EV Stuff catalogue says to start a new Dodge That pilot to begin.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "collision-damage",
+      "name": "Collision Damage",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A small EV Nova challenge plug-in that makes asteroids cause collision damage. The EV Stuff catalogue says it can be started from any mission computer.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "nova-shields",
+      "name": "Shields",
+      "game": "nova",
+      "version": null,
+      "author": "Dark Revenant",
+      "description": "An EV Nova shield-graphics plug-in, tweaked for improved scaling and masking, with a version for ARPIA2.",
+      "compatibility": [
+        "EV Nova",
+        "ARPIA II variant"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "white-dwarf",
+      "name": "White Dwarf",
+      "game": "nova",
+      "version": "Beta 1.3",
+      "author": null,
+      "description": "A fan-made sequel to EV Nova, presented as a total-conversion scenario.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://escape-velocity.games/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "ev-polycon",
+      "name": "EV Polycon",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A substantial total-conversion plug-in presenting a rich, detailed alien universe for the Nova engine.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://escape-velocity.games/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "arpia-ii",
+      "name": "ARPIA II",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A major EV Nova plug-in with distinctive graphics contributions from members of the original ATMOS team; associated with a companion novel.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://www.arpia.be/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "realm-of-prey",
+      "name": "Realm of Prey",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A total conversion originally created for EV Classic and later ported to the Nova engine.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://escape-velocity.games/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "starfleet-adventures",
+      "name": "Starfleet Adventures",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A Star Trek: The Original Series-themed total-conversion scenario for the Nova engine.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://www.arpia.be/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "colosseum",
+      "name": "Colosseum",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A combat-focused total conversion for EV Nova, documented in the EV Nova community wiki.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://escape-velocity.games/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "acheron",
+      "name": "Acheron",
+      "game": "nova",
+      "version": "1.1",
+      "author": null,
+      "description": "A focused EV Nova total conversion emphasizing depth and a more concentrated scenario.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://escape-velocity.games/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "ashen-galaxy",
+      "name": "Ashen Galaxy",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "An EV Nova total conversion built around conflict with an alien species, featuring custom graphics.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://escape-velocity.games/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "brotherhood-of-the-kestrel",
+      "name": "Brotherhood of the Kestrel",
+      "game": "classic",
+      "version": null,
+      "author": null,
+      "description": "A consolidation of several entries from the Empire series of plug-ins for Escape Velocity Classic.",
+      "compatibility": [
+        "Escape Velocity Classic"
+      ],
+      "source_url": "https://escape-velocity.games/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "pale",
+      "name": "Pale",
+      "game": "classic",
+      "version": null,
+      "author": null,
+      "description": "An ambitious expansion plug-in for Escape Velocity Classic.",
+      "compatibility": [
+        "Escape Velocity Classic"
+      ],
+      "source_url": "https://escape-velocity.games/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "ev-game-expander",
+      "name": "EV Game Expander",
+      "game": "classic",
+      "version": "1.1 (Nova port)",
+      "author": null,
+      "description": "A large expansion for Escape Velocity Classic, with a Nova-engine port also catalogued by the community archive.",
+      "compatibility": [
+        "Escape Velocity Classic",
+        "EV Game Expander for Nova"
+      ],
+      "source_url": "https://escape-velocity.games/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "reign-of-the-ue",
+      "name": "Reign of the UE",
+      "game": "override",
+      "version": "1.0.2",
+      "author": "Coraxus (Nova port); original by UE Patriot",
+      "description": "A story expansion for EV Override for Nova continuing the UE–Voinian conflict after a major campaign objective. The Nexus Mods page documents version 1.0.2.",
+      "compatibility": [
+        "EV Override for Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/7",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only",
+      "permission_note": "Uploader permits re-upload with credit to Coraxus and UE Patriot, but the page says some included assets belong to other authors and require separate permission. Keep listing-only until those asset rights are resolved.",
+      "permission_source_url": "https://www.nexusmods.com/escapevelocitynova/mods/7"
     }
   ]
 }
