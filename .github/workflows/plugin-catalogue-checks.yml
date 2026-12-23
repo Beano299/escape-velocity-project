@@ -1,0 +1,70 @@
+name: Plug-in catalogue checks
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'plugins.html'
+      - 'plugin-library.js'
+      - 'plugin-library.css'
+      - 'data/plugins.json'
+      - '.github/workflows/plugin-catalogue-checks.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-catalogue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check JavaScript syntax
+        run: node --check plugin-library.js
+
+      - name: Validate catalogue JSON and publication rules
+        run: |
+          node --input-type=commonjs <<'NODE'
+          const fs = require('node:fs');
+          const assert = require('node:assert/strict');
+          const data = JSON.parse(fs.readFileSync('data/plugins.json', 'utf8'));
+          const script = fs.readFileSync('plugin-library.js', 'utf8');
+          const html = fs.readFileSync('plugins.html', 'utf8');
+
+          assert.equal(data.schema_version, 1, 'Unexpected catalogue schema version');
+          assert.ok(Array.isArray(data.plugins), 'Catalogue plugins must be an array');
+
+          const ids = new Set();
+          for (const plugin of data.plugins) {
+            assert.ok(plugin.id && typeof plugin.id === 'string', 'Every entry needs an id');
+            assert.ok(!ids.has(plugin.id), 'Duplicate plug-in id: ' + plugin.id);
+            ids.add(plugin.id);
+            assert.ok(plugin.name && typeof plugin.name === 'string', 'Every entry needs a name');
+            assert.ok(['classic', 'override', 'nova'].includes(plugin.game), 'Invalid game for ' + plugin.id);
+
+            if (plugin.publication_status === 'download-available') {
+              assert.equal(plugin.redistribution_permission, 'verified',
+                'Downloads require verified redistribution permission: ' + plugin.id);
+              assert.match(plugin.download_url || '', /^https:\/\//i,
+                'Downloads require an HTTPS URL: ' + plugin.id);
+              assert.ok(plugin.file_name, 'Published downloads need a filename: ' + plugin.id);
+              assert.ok(Number.isInteger(plugin.file_size_bytes) && plugin.file_size_bytes > 0,
+                'Published downloads need a positive file size: ' + plugin.id);
+              assert.match(plugin.sha256 || '', /^[a-f0-9]{64}$/i,
+                'Published downloads need a SHA-256 checksum: ' + plugin.id);
+            }
+          }
+
+          assert.ok(script.includes("fetch('data/plugins.json')"), 'Library script must load catalogue JSON');
+          assert.ok(script.includes("p.redistribution_permission === 'verified'"),
+            'Download rendering must require verified permission');
+          assert.ok(html.includes('id="plugin-grid"'), 'Library page needs its catalogue container');
+          console.log('Catalogue validation passed for ' + data.plugins.length + ' entries.');
+          NODE
