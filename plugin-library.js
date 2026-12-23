@@ -1,1 +1,63 @@
-const search=document.querySelector('#plugin-search');const filters=[...document.querySelectorAll('.filter')];const cards=[...document.querySelectorAll('.plugin-card')];const count=document.querySelector('#result-count');let active='all';function update(){const q=(search.value||'').trim().toLowerCase();let n=0;cards.forEach(card=>{const matchGame=active==='all'||card.dataset.game===active;const matchText=(card.dataset.search+' '+card.innerText).toLowerCase().includes(q);const show=matchGame&&matchText;card.hidden=!show;if(show)n++});count.textContent=n+' catalogue '+(n===1?'entry':'entries')}filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(b=>b.classList.remove('active'));button.classList.add('active');active=button.dataset.filter;update()}));search.addEventListener('input',update);const year=document.querySelector('#year');if(year)year.textContent=new Date().getFullYear();
+(() => {
+  const search = document.querySelector('#plugin-search');
+  const filters = [...document.querySelectorAll('.filter')];
+  const grid = document.querySelector('#plugin-grid');
+  const count = document.querySelector('#result-count');
+  const stats = document.querySelector('.library-stats');
+  const year = document.querySelector('#year');
+  let plugins = [];
+  let active = 'all';
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const size = bytes => {
+    if (!Number.isFinite(bytes) || bytes <= 0) return '';
+    const units=['B','KB','MB','GB']; let n=bytes, i=0;
+    while(n>=1024 && i<3){n/=1024;i++;}
+    return (i ? n.toFixed(1) : n) + ' ' + units[i];
+  };
+  function card(p, index) {
+    const allowed = p.redistribution_permission === 'verified' &&
+      p.publication_status === 'download-available' && /^https:\/\//i.test(p.download_url || '');
+    const game = ({classic:'CLASSIC',override:'OVERRIDE',nova:'NOVA'})[p.game] || 'COMMUNITY';
+    const compat = Array.isArray(p.compatibility) ? p.compatibility.join(', ') : 'Not yet confirmed';
+    const source = /^https:\/\//i.test(p.source_url || '') ?
+      '<a class="plugin-source" href="' + esc(p.source_url) + '" target="_blank" rel="noopener noreferrer">AUTHOR / SOURCE PAGE ↗</a>' : '';
+    const download = allowed ?
+      '<a class="plugin-download" href="' + esc(p.download_url) + '" target="_blank" rel="noopener noreferrer">DOWNLOAD ' + (p.version ? 'v'+esc(p.version) : 'PLUG-IN') + ' ↗</a>' :
+      '<span class="listing-note">Download not available yet. Source and redistribution permission must be verified first.</span>';
+    const checksum = allowed && p.sha256 ? '<p class="plugin-checksum"><strong>SHA-256</strong><code>'+esc(p.sha256)+'</code></p>' : '';
+    const file = allowed && p.file_name ? '<p class="plugin-file">'+esc(p.file_name)+(p.file_size_bytes ? ' · '+size(p.file_size_bytes) : '')+'</p>' : '';
+    return '<article class="plugin-card" data-game="'+esc(p.game)+'" data-search="'+esc([p.name,p.description,p.author,p.version,compat].join(' '))+'">' +
+      '<div class="plugin-art"><span class="plugin-index">EVP / '+String(index+1).padStart(3,'0')+'</span><div class="plugin-orb"></div><span class="plugin-art-label">'+game+' UNIVERSE</span></div>' +
+      '<div class="plugin-details"><div class="plugin-meta"><span class="tag">'+game+' PLUG-IN</span><span class="availability">'+(allowed?'DOWNLOAD VERIFIED':'LISTING ONLY')+'</span></div>' +
+      '<h3>'+esc(p.name)+'</h3><p>'+esc(p.description)+'</p><dl><div><dt>COMPATIBILITY</dt><dd>'+esc(compat)+'</dd></div></dl>' +
+      (p.version ? '<p class="plugin-file">VERSION '+esc(p.version)+'</p>' : '') +
+      (p.author ? '<p class="plugin-file">AUTHOR '+esc(p.author)+'</p>' : '') +
+      download+file+checksum+source+'</div></article>';
+  }
+  function render() {
+    const q=(search?.value || '').trim().toLowerCase();
+    const visible=plugins.filter(p => (active==='all'||p.game===active) &&
+      [p.name,p.description,p.author,p.version,...(p.compatibility||[])].join(' ').toLowerCase().includes(q));
+    grid.innerHTML=visible.map(p=>card(p,plugins.indexOf(p))).join('')+
+      (visible.length ? '<div class="empty-card"><span class="empty-symbol">＋</span><h3>MORE FRONTIERS AWAIT</h3><p>More community plug-ins will appear as details and permissions are verified.</p></div>' :
+      '<div class="empty-card"><h3>NO MATCHES FOUND</h3><p>Try another search or game filter.</p></div>');
+    if(count) count.textContent=visible.length+' catalogue '+(visible.length===1?'entry':'entries');
+    const total=stats?.querySelector('b');
+    if(total) total.textContent=String(plugins.length).padStart(2,'0');
+  }
+  filters.forEach(button=>button.addEventListener('click',()=>{
+    filters.forEach(item=>item.classList.remove('active'));
+    button.classList.add('active'); active=button.dataset.filter; render();
+  }));
+  search?.addEventListener('input',render);
+  if(year) year.textContent=new Date().getFullYear();
+  fetch('data/plugins.json').then(r=>{if(!r.ok) throw new Error('Catalogue unavailable'); return r.json();})
+    .then(data=>{
+      if(!data || !Array.isArray(data.plugins)) throw new Error('Invalid catalogue');
+      plugins=data.plugins.filter(p=>p && p.id && p.name && ['classic','override','nova'].includes(p.game));
+      render();
+    }).catch(()=>{
+      grid.innerHTML='<div class="empty-card"><h3>CATALOGUE TEMPORARILY UNAVAILABLE</h3><p>Please try again later.</p></div>';
+      if(count) count.textContent='Catalogue unavailable';
+    });
+})();
