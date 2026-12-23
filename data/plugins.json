@@ -81,6 +81,187 @@
       "publication_status": "listing-only",
       "permission_note": "Nexus Mods file permissions explicitly allow uploading this file to other sites provided drfiveminusminus is credited as creator. Preserve the page's listed contributor credits, including SharkyNebula and the EV Override team.",
       "permission_source_url": "https://www.nexusmods.com/escapevelocitynova/mods/9"
+    },
+    {
+      "id": "ida-courier",
+      "name": "IDA Courier",
+      "game": "nova",
+      "version": "1.0",
+      "author": "userexec (uploaded by taytay1337)",
+      "description": "A simple, inexpensive lightweight freighter based on the original EV Courier, adapted for the EV Nova universe.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/3",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only",
+      "permission_note": "Nexus lists the assets as belonging to the author or being free-to-use resources; separate permission to rehost the complete file has not been confirmed."
+    },
+    {
+      "id": "association-prelude",
+      "name": "Association Prelude",
+      "game": "nova",
+      "version": "1.1",
+      "author": "LadyOfTheCosmonium",
+      "description": "Turns the Association storyline into a longer prelude to the Rebellion storyline, with a revised transition into the Rebellion campaign.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/4",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "verified",
+      "publication_status": "listing-only",
+      "permission_note": "Nexus upload permission allows rehosting with creator credit. Asset use also requires credit. No file is being mirrored yet."
+    },
+    {
+      "id": "supernova-graphical-overhaul",
+      "name": "SuperNOVA Graphical Overhaul",
+      "game": "nova",
+      "version": "1.8.1",
+      "author": "RavelinW (original upload by drfiveminusminus)",
+      "description": "A major visual overhaul replacing ship, planet and projectile graphics, with larger ships, faction shields, engine glows, running lights and revised weapon effects.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/6",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": "CC BY-NC-SA 4.0",
+      "redistribution_permission": "restricted",
+      "publication_status": "listing-only",
+      "permission_note": "The author states the contents are CC BY-NC-SA 4.0 and include assets credited to Supernova Shipyards and other artists. Any reuse must comply with the licence and attribution/share-alike/non-commercial terms."
+    },
+    {
+      "id": "reign-of-the-ue",
+      "name": "Reign of the UE",
+      "game": "override",
+      "version": "1.0.2",
+      "author": "Coraxus; original scenario by UE Patriot",
+      "description": "An expanded Override scenario continuing the UE storyline after a major campaign objective. This is the Nova-engine port of the original scenario.",
+      "compatibility": [
+        "EV Override for Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/7",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "partial",
+      "publication_status": "listing-only",
+      "permission_note": "The porter permits rehosting with credit to Coraxus and UE Patriot. The page identifies third-party assets that require separate permission, so the complete package is not cleared for mirroring."
+    },
+    {
+      "id": "21st-century-nova",
+      "name": "21st Century Nova",
+      "game": "nova",
+      "version": "1.0",
+      "author": "drfiveminusminus",
+      "description": "Replaces EV Nova weapon sounds and several miscellaneous sound effects with humorous modern sound effects.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/8",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only",
+      "permission_note": "Nexus listing found; rehosting permission has not yet been verified."
+    },
+    {
+      "id": "argosy-sprite-mod",
+      "name": "Argosy Sprite Mod",
+      "game": "nova",
+      "version": "1.0",
+      "author": "Thinslayer",
+      "description": "Changes the Argosy's folding-wing animation so the wings fold inward for hyperspace.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/10",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "verified",
+      "publication_status": "listing-only",
+      "permission_note": "The author permits rehosting with credit and says the readme allows reuse; the listed file is the Mac OS version and requires conversion for Windows. No file is mirrored yet."
+    },
+    {
+      "id": "specific-storyline-start-locations",
+      "name": "Specific Storyline Start Locations",
+      "game": "nova",
+      "version": "1.0",
+      "author": "Cavanoskus",
+      "description": "Removes random triggers from three major storyline starting missions, requiring the player to visit specific locations to begin them.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/11",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "prohibited",
+      "publication_status": "listing-only",
+      "permission_note": "The author explicitly prohibits uploading the file to other sites. Link to the original Nexus page only."
+    },
+    {
+      "id": "plugpack",
+      "name": "PlugPack",
+      "game": "nova",
+      "version": "V19 beta series (Nexus page version v1)",
+      "author": "Anarath and credited contributors",
+      "description": "A modular Nova expansion combining 12 plug-ins with 150+ outfits, ships, missions, starting options, ship variants, a player-owned shipyard and technical data. The author recommends avoiding other plug-ins because of possible resource conflicts.",
+      "compatibility": [
+        "EV Nova Community Edition r4 or later"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/12",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only",
+      "permission_note": "Compilation includes work and artwork by many contributors. Rehosting permission and individual contributor rights need to be checked; do not mirror without confirmation."
+    },
+    {
+      "id": "smoother-rotations",
+      "name": "Smoother Rotations",
+      "game": "nova",
+      "version": "1.5.0",
+      "author": "severianvoid",
+      "description": "A Windows utility that increases ship rotation and animation frame resolution, then generates an overwrite plug-in from the user's own Nova installation and installed plug-ins. Requires EV Nova Community Edition.",
+      "compatibility": [
+        "EV Nova Community Edition",
+        "Windows utility; Python source available"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/13",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "prohibited",
+      "publication_status": "listing-only",
+      "permission_note": "The author explicitly prohibits uploading the utility to other sites. Link to Nexus only; this is a utility, not a ready-made plug-in."
     }
   ]
 }
