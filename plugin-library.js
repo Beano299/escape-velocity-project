@@ -29,16 +29,16 @@
       '<a class="plugin-source" href="' + esc(p.source_url) + '" target="_blank" rel="noopener noreferrer">AUTHOR / SOURCE PAGE ↗</a>' : '';
     const download = allowed ?
       '<a class="plugin-download" href="' + esc(p.download_url) + '" target="_blank" rel="noopener noreferrer">DOWNLOAD ' + (p.version ? 'v'+esc(p.version) : 'PLUG-IN') + ' ↗</a>' :
-      '<span class="listing-note">Download not available yet. Source and redistribution permission must be verified first.</span>';
-    const checksum = allowed && p.sha256 ? '<p class="plugin-checksum"><strong>SHA-256</strong><code>'+esc(p.sha256)+'</code></p>' : '';
+      '<span class="listing-note">This catalogue links to the creator’s original page. The file is not hosted here.</span>';
+    const checksum = allowed && p.sha256 ? '<p class="plugin-checksum"><strong>SHA-256</strong><code>'+esc(p.sha256)+'</code></p>' : '';\n    const permissionLabels = {verified:'REHOSTING PERMISSION CONFIRMED',partial:'PARTIAL PERMISSION — ASSET CHECK NEEDED',restricted:'LICENCE RESTRICTIONS APPLY',prohibited:'REHOSTING PROHIBITED',unverified:'PERMISSION NOT VERIFIED'};\n    const permission = '<p class="plugin-permission"><strong>REDISTRIBUTION:</strong> '+esc(permissionLabels[p.redistribution_permission] || 'NOT VERIFIED')+(p.permission_note ? ' · '+esc(p.permission_note) : '')+'</p>';
     const file = allowed && p.file_name ? '<p class="plugin-file">'+esc(p.file_name)+(p.file_size_bytes ? ' · '+size(p.file_size_bytes) : '')+'</p>' : '';
     return '<article class="plugin-card" data-game="'+esc(p.game)+'" data-search="'+esc([p.name,p.description,p.author,p.version,compat].join(' '))+'">' +
       '<div class="plugin-art">'+(coverArt[p.id] ? '<img class="plugin-cover" src="'+coverArt[p.id]+'" alt="'+esc(p.name)+' cover artwork" loading="lazy">' : '<div class="plugin-orb"></div>')+'<span class="plugin-index">EVP / '+String(index+1).padStart(3,'0')+'</span><span class="plugin-art-label">'+game+' UNIVERSE</span></div>' +
-      '<div class="plugin-details"><div class="plugin-meta"><span class="tag">'+game+' PLUG-IN</span><span class="availability">'+(allowed?'DOWNLOAD VERIFIED':'LISTING ONLY')+'</span></div>' +
+      '<div class="plugin-details"><div class="plugin-meta"><span class="tag">'+game+' '+(p.kind==='utility'?'UTILITY':'PLUG-IN')+'</span><span class="availability">'+(allowed?'DOWNLOAD VERIFIED':'SOURCE LINK')+'</span></div>' +
       '<h3>'+esc(p.name)+'</h3><p>'+esc(p.description)+'</p><dl><div><dt>COMPATIBILITY</dt><dd>'+esc(compat)+'</dd></div></dl>' +
       (p.version ? '<p class="plugin-file">VERSION '+esc(p.version)+'</p>' : '') +
       (p.author ? '<p class="plugin-file">AUTHOR '+esc(p.author)+'</p>' : '') +
-      download+file+checksum+source+'</div></article>';
+      download+file+checksum+permission+source+'</div></article>';
   }
   function render() {
     const q=(search?.value || '').trim().toLowerCase();
