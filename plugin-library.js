@@ -26,10 +26,10 @@
     const game = ({classic:'CLASSIC',override:'OVERRIDE',nova:'NOVA'})[p.game] || 'COMMUNITY';
     const compat = Array.isArray(p.compatibility) ? p.compatibility.join(', ') : 'Not yet confirmed';
     const source = /^https:\/\//i.test(p.source_url || '') ?
-      '<a class="plugin-source" href="' + esc(p.source_url) + '" target="_blank" rel="noopener noreferrer">AUTHOR / SOURCE PAGE ↗</a>' : '';
+      '<a class="plugin-source" href="' + esc(p.source_url) + '" target="_blank" rel="noopener noreferrer">EXTERNAL ARCHIVE / SOURCE ↗</a>' : '';
     const download = allowed ?
       '<a class="plugin-download" href="' + esc(p.download_url) + '" target="_blank" rel="noopener noreferrer">DOWNLOAD ' + (p.version ? 'v'+esc(p.version) : 'PLUG-IN') + ' ↗</a>' :
-      '<span class="listing-note">This catalogue links to the creator’s original page. The file is not hosted here.</span>';
+      '<span class="listing-note">External source only. This file is not hosted by this project; check the original archive for its documentation and terms.</span>';
     const checksum = allowed && p.sha256 ? '<p class="plugin-checksum"><strong>SHA-256</strong><code>'+esc(p.sha256)+'</code></p>' : '';\n    const permissionLabels = {verified:'REHOSTING PERMISSION CONFIRMED',partial:'PARTIAL PERMISSION — ASSET CHECK NEEDED',restricted:'LICENCE RESTRICTIONS APPLY',prohibited:'REHOSTING PROHIBITED',unverified:'PERMISSION NOT VERIFIED'};\n    const permission = '<p class="plugin-permission"><strong>REDISTRIBUTION:</strong> '+esc(permissionLabels[p.redistribution_permission] || 'NOT VERIFIED')+(p.permission_note ? ' · '+esc(p.permission_note) : '')+'</p>';
     const file = allowed && p.file_name ? '<p class="plugin-file">'+esc(p.file_name)+(p.file_size_bytes ? ' · '+size(p.file_size_bytes) : '')+'</p>' : '';
     return '<article class="plugin-card" data-game="'+esc(p.game)+'" data-search="'+esc([p.name,p.description,p.author,p.version,compat].join(' '))+'">' +
