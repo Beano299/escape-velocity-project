@@ -261,7 +261,8 @@
       "licence": null,
       "redistribution_permission": "prohibited",
       "publication_status": "listing-only",
-      "permission_note": "The author explicitly prohibits uploading the utility to other sites. Link to Nexus only; this is a utility, not a ready-made plug-in."
+      "permission_note": "The author explicitly prohibits uploading the utility to other sites. Link to Nexus only; this is a utility, not a ready-made plug-in.",
+      "kind": "utility"
     }
   ]
 }
