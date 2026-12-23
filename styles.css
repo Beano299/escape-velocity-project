@@ -130,3 +130,36 @@ body{
 .art-source{display:inline-block;margin:10px 13px 0;color:#8fb4c9;font-size:9px;letter-spacing:.7px;text-decoration:none;text-transform:uppercase}
 .art-source:hover{color:#d8f4ff;text-decoration:underline}
 .game-card.rev .game-art-image{object-fit:contain;padding:18px;background:#071321}
+
+
+/* Visibility and cache-refresh correction: keep the deep-space canvas behind all content. */
+.site-starfield{
+  display:block!important;
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  opacity:.62;
+  background:
+    radial-gradient(2px 2px at 5% 12%,rgba(235,249,255,.95) 55%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 14% 42%,rgba(190,225,255,.9) 55%,transparent 100%),
+    radial-gradient(2px 2px at 27% 76%,rgba(235,249,255,.88) 55%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 39% 23%,rgba(210,240,255,.92) 55%,transparent 100%),
+    radial-gradient(2px 2px at 53% 61%,rgba(235,249,255,.88) 55%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 67% 14%,rgba(190,225,255,.9) 55%,transparent 100%),
+    radial-gradient(2px 2px at 79% 82%,rgba(235,249,255,.9) 55%,transparent 100%),
+    radial-gradient(1.5px 1.5px at 92% 35%,rgba(210,240,255,.9) 55%,transparent 100%),
+    radial-gradient(ellipse at 18% 28%,rgba(20,125,174,.28),transparent 44%),
+    radial-gradient(ellipse at 82% 68%,rgba(112,75,164,.24),transparent 46%);
+  background-size:100% 100%;
+  animation:site-stars-pulse 18s ease-in-out infinite alternate;
+}
+main,.site-footer{position:relative;z-index:1}
+.intro-section{background:rgba(10,20,34,.48)}
+.games-section,.library-content{background:rgba(13,25,41,.5)}
+.feature-band{background:linear-gradient(110deg,rgba(16,31,49,.56),rgba(10,21,35,.52))}
+.android-section{background:rgba(9,19,33,.5)}
+.community-section{background:rgba(14,27,43,.5)}
+.ticker{background:rgba(11,23,38,.55)}
+.site-footer{background:rgba(7,13,23,.78)}
+.game-art-image{display:block!important;visibility:visible!important;opacity:1!important}
