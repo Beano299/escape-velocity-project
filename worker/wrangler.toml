@@ -1,0 +1,8 @@
+name = "evp-community-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-23"
+
+# Scaffold only. No R2, Queue, D1 or public upload bindings are configured.
+# Configure the exact website origin as a Worker secret/variable before deployment.
+[vars]
+SERVICE_STAGE = "scaffold"
