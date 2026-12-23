@@ -803,6 +803,46 @@
       "redistribution_permission": "unverified",
       "publication_status": "listing-only",
       "permission_note": "Listed in the community-maintained Escape Velocity download archive. This website links to the external archive only; independent redistribution permission and package provenance have not been verified."
+    },
+    {
+      "id": "colosseum",
+      "name": "Colosseum",
+      "game": "nova",
+      "version": "1.2",
+      "author": "JoshTigerheart and contributors",
+      "description": "A combat-focused Nova total conversion built around arena battles, ship customization, progression and a supporting storyline.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://download.escape-velocity.games/Colosseum.zip",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only",
+      "permission_note": "Community archive source. Rehosting permission for the complete package and contributor assets has not been confirmed."
+    },
+    {
+      "id": "arpia-ii",
+      "name": "ARPIA II",
+      "game": "nova",
+      "version": null,
+      "author": "ATMOS team contributors",
+      "description": "A celebrated large-scale Nova plug-in with extensive original graphics and a related fiction project. Consult the creator's site for details.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://www.arpia.be/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only",
+      "permission_note": "Creator website only; no permission to mirror files or reuse artwork has been confirmed."
     }
   ]
 }
