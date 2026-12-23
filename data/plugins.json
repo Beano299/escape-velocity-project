@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-23",
+  "plugins": [
+    {
+      "id": "revolution",
+      "name": "Revolution (rEV)",
+      "game": "classic",
+      "version": null,
+      "author": null,
+      "description": "An optional plug-in experience for Escape Velocity Classic. In EVN-Native, rEV is offered as an optional Classic plug-in rather than a separate game edition.",
+      "compatibility": ["Escape Velocity Classic"],
+      "source_url": null,
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    }
+  ]
+}
