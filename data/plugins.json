@@ -60,6 +60,197 @@
       "licence": null,
       "redistribution_permission": "unverified",
       "publication_status": "listing-only"
+    },
+    {
+      "id": "plugpack",
+      "name": "PlugPack",
+      "game": "nova",
+      "version": "v1",
+      "author": "Anarath",
+      "description": "A modular EV Nova expansion comprising 12 plug-ins for outfits, ships, starting options, missions, ship variants, visual enhancements, in-game technical information and a player-owned shipyard. Requires EV Nova Community Edition r4 or later.",
+      "compatibility": [
+        "EV Nova Community Edition r4 or later"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/12",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "brave-new-void",
+      "name": "Brave New Void",
+      "game": "nova",
+      "version": "1.1",
+      "author": "drfiveminusminus",
+      "description": "A major EV Nova expansion and rework with balance changes, bug fixes, new ships, missions, outfits, locations, factions and side storylines.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/9",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "the-frozen-heart",
+      "name": "The Frozen Heart",
+      "game": "nova",
+      "version": null,
+      "author": "Martin Turner",
+      "description": "A classic adventure originally made for the Escape Velocity series and ported to the Nova engine. The maintained EV Stuff page notes a later update with minor fixes.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "femme-fatale",
+      "name": "Femme Fatale",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A sequel to The Frozen Heart, ported to the Nova engine. The maintained EV Stuff page records its initial release in April 2025.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "evo-extras",
+      "name": "EVO Extras",
+      "game": "override",
+      "version": null,
+      "author": null,
+      "description": "A collection of five small plug-ins for EV Override for Nova. The maintained EV Stuff page records an update to match EVO changes in January 2023.",
+      "compatibility": [
+        "EV Override for Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "evo-facelift",
+      "name": "EVO Facelift",
+      "game": "override",
+      "version": "1.0.7",
+      "author": "Tim Morgan",
+      "description": "A graphical facelift for EV Override for Nova. The maintained EV Stuff page records an update to match EVO changes in January 2023.",
+      "compatibility": [
+        "EV Override for Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "cold-fusion-for-nova",
+      "name": "Cold Fusion for Nova",
+      "game": "override",
+      "version": "1.0.1",
+      "author": "Dreamwave Studios; ported to the Nova engine by Dr. Trowel",
+      "description": "A graphics replacement for EV Override, ported to the Nova engine. The maintained EV Stuff page records a minor-improvements release in October 2009.",
+      "compatibility": [
+        "EV Override for Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "dodge-that",
+      "name": "Dodge That",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A small EV Nova plug-in built around dodging a torpedo; the author-maintained EV Stuff catalogue says to start a new Dodge That pilot to begin.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "collision-damage",
+      "name": "Collision Damage",
+      "game": "nova",
+      "version": null,
+      "author": null,
+      "description": "A small EV Nova challenge plug-in that makes asteroids cause collision damage. The EV Stuff catalogue says it can be started from any mission computer.",
+      "compatibility": [
+        "EV Nova"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "nova-shields",
+      "name": "Shields",
+      "game": "nova",
+      "version": null,
+      "author": "Dark Revenant",
+      "description": "An EV Nova shield-graphics plug-in, tweaked for improved scaling and masking, with a version for ARPIA2.",
+      "compatibility": [
+        "EV Nova",
+        "ARPIA II variant"
+      ],
+      "source_url": "https://andrews05.github.io/evstuff/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
     }
   ]
 }
