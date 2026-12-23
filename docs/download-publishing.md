@@ -33,3 +33,28 @@ The planned self-service upload backend is not required for maintainers to publi
 - No plug-in release assets are currently published in this repository.
 - The catalogue must not imply that uploads need to be enabled before downloads can be offered.
 - No Cloudflare account or deployment is required for this initial approach.
+
+
+## Catalogue record format
+
+The structured catalogue lives at `data/plugins.json`. Each plug-in record uses these fields:
+
+| Field | Purpose |
+|---|---|
+| `id` | Stable lowercase catalogue identifier |
+| `name` | Public plug-in name |
+| `game` | `classic`, `override`, or `nova` |
+| `version` | Published plug-in version |
+| `author` | Credited author or team |
+| `description` | Short factual summary |
+| `compatibility` | Supported game editions/versions |
+| `source_url` | Author's original project/source page |
+| `download_url` | Direct authorised download or GitHub Release asset |
+| `file_name` | Exact archive filename |
+| `file_size_bytes` | Exact file size in bytes |
+| `sha256` | SHA-256 checksum of the published archive |
+| `licence` | Applicable licence or permission reference |
+| `redistribution_permission` | `verified` or `unverified` |
+| `publication_status` | `listing-only` or `download-available` |
+
+Use `null` for details not yet verified. Do not invent an author, version, licence, file size, checksum or download URL. Only set `publication_status` to `download-available` after the file and permission checks are complete.
