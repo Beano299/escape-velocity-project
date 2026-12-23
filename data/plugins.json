@@ -9,8 +9,50 @@
       "version": null,
       "author": null,
       "description": "An optional plug-in experience for Escape Velocity Classic. In EVN-Native, rEV is offered as an optional Classic plug-in rather than a separate game edition.",
-      "compatibility": ["Escape Velocity Classic"],
+      "compatibility": [
+        "Escape Velocity Classic"
+      ],
       "source_url": null,
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "clavius-and-beyond",
+      "name": "Clavius and Beyond",
+      "game": "classic",
+      "version": "3.70 (EV Classic for Nova)",
+      "author": "DYNA Systems; EV Classic for Nova port by Chris",
+      "description": "A large end-game expansion for Escape Velocity, adding governments, systems, ships, outfits and missions. The maintained page also offers separate legacy Mac OS 9 builds.",
+      "compatibility": [
+        "Escape Velocity Classic",
+        "EV Classic for Nova"
+      ],
+      "source_url": "https://www.ixoft.com/ev/",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "unverified",
+      "publication_status": "listing-only"
+    },
+    {
+      "id": "evo-expanded",
+      "name": "EVO Expanded",
+      "game": "override",
+      "version": "1.0",
+      "author": "Chris Paff (Mag Steelglass)",
+      "description": "An expansion for Guy's EV Override for Nova port, adding story content, balance changes and Nova-engine features. The author notes possible incompatibility with other EVO-on-Nova plug-ins.",
+      "compatibility": [
+        "EV Override for Nova 1.1.1",
+        "EV Nova 1.1.1"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/2",
       "download_url": null,
       "file_name": null,
       "file_size_bytes": null,
