@@ -27,7 +27,8 @@
     'brave-new-void': 'https://staticdelivery.nexusmods.com/mods/3293/images/headers/9_1642532201.jpg',
     'ida-courier': 'https://staticdelivery.nexusmods.com/mods/3293/images/headers/3_1591748217.jpg',
     'association-prelude': 'https://staticdelivery.nexusmods.com/mods/3293/images/4/4-1598995583-1800250112.png',
-    'evo-expanded': 'https://i.imgur.com/nax9CPo.png'
+    'evo-expanded': 'https://i.imgur.com/nax9CPo.png',
+    'supernova-graphical-overhaul': 'https://staticdelivery.nexusmods.com/mods/3293/images/6/6-1715209884-168006961.png'
   };
   const coverCredit = {
     'acheron-1-1': 'Archive artwork · escape-velocity.games',
@@ -42,7 +43,8 @@
     'brave-new-void': 'drfiveminusminus · Nexus Mods',
     'ida-courier': 'userexec · Nexus Mods',
     'association-prelude': 'LadyOfTheCosmonium · Nexus Mods',
-    'evo-expanded': 'Chris Paff · Nexus Mods'
+    'evo-expanded': 'Chris Paff · Nexus Mods',
+    'supernova-graphical-overhaul': 'SharkyNebula & Supernova Shipyards · CC BY-NC-SA 4.0'
   };
   function card(p, index) {
     const allowed = p.redistribution_permission === 'verified' &&
