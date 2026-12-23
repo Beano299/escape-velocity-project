@@ -60,6 +60,27 @@
       "licence": null,
       "redistribution_permission": "unverified",
       "publication_status": "listing-only"
+    },
+    {
+      "id": "brave-new-void",
+      "name": "Brave New Void",
+      "game": "nova",
+      "version": "1.1",
+      "author": "drfiveminusminus",
+      "description": "A major EV Nova expansion and rework with balance changes, bug fixes, new ships, missions, outfits, locations, factions and side storylines.",
+      "compatibility": [
+        "Escape Velocity Nova"
+      ],
+      "source_url": "https://www.nexusmods.com/escapevelocitynova/mods/9",
+      "download_url": null,
+      "file_name": null,
+      "file_size_bytes": null,
+      "sha256": null,
+      "licence": null,
+      "redistribution_permission": "verified",
+      "publication_status": "listing-only",
+      "permission_note": "Nexus Mods file permissions explicitly allow uploading this file to other sites provided drfiveminusminus is credited as creator. Preserve the page's listed contributor credits, including SharkyNebula and the EV Override team.",
+      "permission_source_url": "https://www.nexusmods.com/escapevelocitynova/mods/9"
     }
   ]
 }
