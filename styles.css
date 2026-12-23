@@ -124,3 +124,9 @@ body{
   body{background-attachment:scroll}
   .hero{background:radial-gradient(ellipse at 70% 52%,rgba(20,54,78,.62),transparent 60%),linear-gradient(110deg,rgba(8,15,29,.66),rgba(11,23,39,.62))}
 }
+
+
+/* Source credits for authentic game-card artwork */
+.art-source{display:inline-block;margin:10px 13px 0;color:#8fb4c9;font-size:9px;letter-spacing:.7px;text-decoration:none;text-transform:uppercase}
+.art-source:hover{color:#d8f4ff;text-decoration:underline}
+.game-card.rev .game-art-image{object-fit:contain;padding:18px;background:#071321}
