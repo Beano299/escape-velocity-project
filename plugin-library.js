@@ -29,6 +29,21 @@
     'association-prelude': 'https://staticdelivery.nexusmods.com/mods/3293/images/4/4-1598995583-1800250112.png',
     'evo-expanded': 'https://i.imgur.com/nax9CPo.png'
   };
+  const coverCredit = {
+    'acheron-1-1': 'Archive artwork · escape-velocity.games',
+    'polycon-ev': 'Archive artwork · escape-velocity.games',
+    'the-frozen-heart': 'Archive artwork · escape-velocity.games',
+    'femme-fatale': 'Archive artwork · escape-velocity.games',
+    'pale': 'Archive artwork · escape-velocity.games',
+    'colosseum': 'Archive artwork · escape-velocity.games',
+    'ev-game-expander': 'Archive artwork · escape-velocity.games',
+    'ev-classic-for-nova': 'Classic title artwork · archive source',
+    'ev-override-for-nova': 'Override title artwork · archive source',
+    'brave-new-void': 'drfiveminusminus · Nexus Mods',
+    'ida-courier': 'userexec · Nexus Mods',
+    'association-prelude': 'LadyOfTheCosmonium · Nexus Mods',
+    'evo-expanded': 'Chris Paff · Nexus Mods'
+  };
   function card(p, index) {
     const allowed = p.redistribution_permission === 'verified' &&
       p.publication_status === 'download-available' && /^https:\/\//i.test(p.download_url || '');
@@ -42,7 +57,7 @@
     const checksum = allowed && p.sha256 ? '<p class="plugin-checksum"><strong>SHA-256</strong><code>'+esc(p.sha256)+'</code></p>' : '';\n    const permissionLabels = {verified:'REHOSTING PERMISSION CONFIRMED',partial:'PARTIAL PERMISSION — ASSET CHECK NEEDED',restricted:'LICENCE RESTRICTIONS APPLY',prohibited:'REHOSTING PROHIBITED',unverified:'PERMISSION NOT VERIFIED'};\n    const permission = '<p class="plugin-permission"><strong>REDISTRIBUTION:</strong> '+esc(permissionLabels[p.redistribution_permission] || 'NOT VERIFIED')+(p.permission_note ? ' · '+esc(p.permission_note) : '')+'</p>';
     const file = allowed && p.file_name ? '<p class="plugin-file">'+esc(p.file_name)+(p.file_size_bytes ? ' · '+size(p.file_size_bytes) : '')+'</p>' : '';
     return '<article class="plugin-card" data-game="'+esc(p.game)+'" data-search="'+esc([p.name,p.description,p.author,p.version,compat].join(' '))+'">' +
-      '<div class="plugin-art">'+(coverArt[p.id] ? '<img class="plugin-cover" src="'+coverArt[p.id]+'" alt="'+esc(p.name)+' original artwork" loading="lazy">' : '<div class="plugin-art-missing"><span>ORIGINAL ARTWORK</span><small>Being sourced</small></div>')+'<span class="plugin-index">EVP / '+String(index+1).padStart(3,'0')+'</span><span class="plugin-art-label">'+game+' UNIVERSE</span></div>' +
+      '<div class="plugin-art">'+(coverArt[p.id] ? '<img class="plugin-cover" src="'+coverArt[p.id]+'" alt="'+esc(p.name)+' original artwork" loading="lazy"><span class="plugin-art-credit">'+esc(coverCredit[p.id] || 'Original source artwork')+'</span>' : '<div class="plugin-art-missing"><span>ORIGINAL ARTWORK</span><small>Being sourced</small></div>')+'<span class="plugin-index">EVP / '+String(index+1).padStart(3,'0')+'</span><span class="plugin-art-label">'+game+' UNIVERSE</span></div>' +
       '<div class="plugin-details"><div class="plugin-meta"><span class="tag">'+game+' '+(p.kind==='utility'?'UTILITY':'PLUG-IN')+'</span><span class="availability">'+(allowed?'DOWNLOAD VERIFIED':'SOURCE LINK')+'</span></div>' +
       '<h3>'+esc(p.name)+'</h3><p>'+esc(p.description)+'</p><dl><div><dt>COMPATIBILITY</dt><dd>'+esc(compat)+'</dd></div></dl>' +
       (p.version ? '<p class="plugin-file">VERSION '+esc(p.version)+'</p>' : '') +
