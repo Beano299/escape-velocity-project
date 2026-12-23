@@ -1,7 +1,6 @@
 name: Plug-in suggestion
 description: Suggest an Escape Velocity plug-in for the community catalogue.
 title: "[Plug-in suggestion]: "
-labels: ["plugin-suggestion"]
 body:
   - type: markdown
     attributes:
