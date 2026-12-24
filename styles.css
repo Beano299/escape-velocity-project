@@ -156,3 +156,58 @@ h1 em,h2 em{color:#8adcf0}
 @media(max-width:800px){.flight-deck{padding:58px 24px}.flight-deck-grid{grid-template-columns:1fr}.sector-chart{height:260px}.flight-readout{min-height:280px}}
 @media(max-width:480px){.flight-deck-head{align-items:start;gap:12px;flex-direction:column}.flight-state{padding:0}.sector-chart{height:230px}.system-point{font-size:8px}.flight-readout{padding:20px}}
 @media(prefers-reduced-motion:reduce){.chart-scan{animation:none;top:50%}}
+
+
+/* EV universe interface redesign — game-inspired navigation computer, not generic sci-fi. */
+.hero{min-height:720px}
+.hero-copy{max-width:610px}
+.hero-art.ev-console{right:5%;top:14%;width:min(48%,650px);height:auto;aspect-ratio:1.18;display:flex;flex-direction:column;justify-content:space-between;place-items:initial;padding:18px 20px;background:linear-gradient(145deg,rgba(9,25,39,.96),rgba(3,10,19,.97));border:1px solid rgba(138,220,240,.42);box-shadow:0 24px 90px rgba(0,0,0,.48),inset 0 0 55px rgba(40,127,157,.1);opacity:1;clip-path:polygon(0 0,96% 0,100% 5%,100% 100%,4% 100%,0 95%)}
+.ev-console:before{content:"";position:absolute;inset:7px;border:1px solid rgba(138,190,213,.13);pointer-events:none}
+.console-top,.console-bottom{position:relative;z-index:2;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:8px;letter-spacing:1.6px;color:#a8c1cf}
+.console-top{padding-bottom:13px;border-bottom:1px solid rgba(138,190,213,.2)}
+.console-top span{color:#e4bd7b}
+.console-top i,.console-signal span{display:inline-block;width:6px;height:6px;border-radius:50%;background:#9edda9;box-shadow:0 0 10px #9edda9;margin-right:8px}
+.console-top b{color:#7894a6;font-weight:500}
+.console-map{position:relative;flex:1;min-height:250px;margin:12px 0;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,rgba(30,103,132,.25),transparent 65%)}
+.console-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(138,220,240,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(138,220,240,.075) 1px,transparent 1px);background-size:30px 30px;mask-image:radial-gradient(ellipse,black 30%,transparent 90%)}
+.console-orbit{position:absolute;border:1px solid rgba(138,220,240,.18);border-radius:50%;width:64%;height:130%;left:18%;top:-15%;transform:rotate(28deg)}
+.console-orbit.orbit-two{width:82%;height:150%;left:8%;top:-25%;transform:rotate(-35deg);border-color:rgba(230,182,111,.17)}
+.console-map svg{position:absolute;inset:0;width:100%;height:100%}
+.console-map svg path{fill:none;stroke:rgba(138,220,240,.72);stroke-width:1.5;stroke-dasharray:5 7;vector-effect:non-scaling-stroke}
+.console-star{position:absolute;display:flex;flex-direction:column;gap:3px;font-size:9px;letter-spacing:1px;color:#e1edf3;text-shadow:0 2px 8px #020811}
+.console-star i{width:8px;height:8px;border-radius:50%;background:#8adcf0;box-shadow:0 0 0 5px rgba(138,220,240,.12),0 0 17px #8adcf0;margin-bottom:4px}
+.console-star small{font-size:7px;color:#839dad}
+.star-one{left:9%;top:64%}.star-two{left:35%;top:23%}.star-three{right:7%;top:48%}
+.star-three i{background:#e6b66f;box-shadow:0 0 0 5px rgba(230,182,111,.12),0 0 17px #e6b66f}
+.console-map-code{position:absolute;left:5px;top:5px;font-size:7px;letter-spacing:1px;color:#7894a6}
+.console-bottom{padding:12px 0;border-top:1px solid rgba(138,190,213,.2);border-bottom:1px solid rgba(138,190,213,.2);font-size:7px}
+.console-bottom b{font-size:8px;color:#e6bd7e;letter-spacing:1px}
+.console-signal{position:relative;z-index:2;padding-top:10px;font-size:7px;letter-spacing:1.4px;color:#8ca6b5}
+.console-signal span{width:5px;height:5px}
+.hero-index{z-index:4}
+.game-card{position:relative;overflow:hidden}
+.game-card:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;background:linear-gradient(135deg,transparent 45%,rgba(138,220,240,.07))}
+.game-art{height:225px;border-bottom:1px solid rgba(138,190,213,.22);background-color:#06111d}
+.game-art:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(2,8,16,.06),rgba(2,8,16,.18) 55%,rgba(2,8,16,.58))}
+.game-art-image{padding:18px;filter:drop-shadow(0 8px 22px rgba(0,0,0,.5))}
+.game-number,.game-coordinate{z-index:3}
+.game-info{position:relative}
+.game-info h3{font-size:clamp(25px,2.5vw,34px);letter-spacing:1px}
+.game-info .game-tag{letter-spacing:1.8px}
+.game-card.classic .game-art{background:radial-gradient(ellipse at 50% 42%,rgba(87,129,137,.48),#0a1a26 65%,#050b14)}
+.game-card.override .game-art{background:radial-gradient(ellipse at 50% 42%,rgba(160,104,59,.42),#1a1a22 65%,#080b13)}
+.game-card.nova .game-art{background:radial-gradient(ellipse at 50% 42%,rgba(48,112,151,.5),#0a1b2a 65%,#050b14)}
+.game-card.rev .game-art{background:radial-gradient(ellipse at 50% 42%,rgba(147,102,53,.42),#111c26 65%,#050b14)}
+.game-info .card-link{border-top:1px solid rgba(138,190,213,.18);padding-top:15px}
+.edition-download{position:relative;z-index:1}
+.flight-deck{background:linear-gradient(180deg,rgba(5,13,24,.96),rgba(7,19,31,.94))}
+.flight-readout{border-color:rgba(138,220,240,.25)}
+.readout-top{color:#e6bd7e}
+.readout-link{color:#8adcf0}
+.section-kicker{letter-spacing:2.5px}
+.intro-section{position:relative}
+.intro-section:before,.games-section:before,.community-section:before{content:"";display:block;position:absolute;left:clamp(22px,10vw,160px);right:clamp(22px,10vw,160px);top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(138,220,240,.32),transparent)}
+.android-section{border-top:1px solid rgba(138,190,213,.2);border-bottom:1px solid rgba(138,190,213,.2)}
+@media(max-width:900px){.hero-art.ev-console{right:2%;width:49%;top:20%}.game-art{height:190px}}
+@media(max-width:650px){.hero{min-height:850px}.hero-art.ev-console{top:auto;bottom:65px;right:5%;width:90%;height:auto;aspect-ratio:1.2;opacity:.96;padding:12px}.console-map{min-height:180px}.console-top{font-size:7px}.console-bottom{font-size:6px}.console-bottom b{font-size:7px}.console-signal{font-size:6px}.game-art{height:155px}.game-info h3{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.console-map *{animation:none!important}}
