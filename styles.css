@@ -272,3 +272,28 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 @media(max-width:850px){.ev-dashboard{grid-template-columns:1fr}.ev-frontier-panel{display:grid;grid-template-columns:1fr 1fr;align-items:start}.ev-frontier-panel>.ev-panel-title{grid-column:1/-1}.ev-frontier-panel .sector-chart{height:270px}.ev-chart-readout{align-self:center}.ev-games .game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ev-games .game-art{height:150px}.site-footer{grid-template-columns:1fr 1fr}.site-footer p{grid-column:1/-1;grid-row:2}}
 @media(max-width:600px){.ev-shell-header{padding:0 5px;border-width:3px}.ev-masthead{height:145px}.masthead-logo{width:76%;height:100%}.masthead-planet{width:55%;left:-20%;bottom:-105%}.masthead-ship{left:1%;font-size:45px}.ev-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.ev-nav a{min-height:38px;font-size:10px;gap:5px}.ev-nav a:nth-child(2){grid-column:span 1}.ev-nav a:last-child{grid-column:span 2}.ev-page-frame{padding:8px;border-width:3px}.ev-welcome{padding:0 6px 10px}.ev-games .game-grid{gap:4px;padding:4px}.ev-games .game-art{height:110px}.ev-games .game-info{padding:7px}.ev-games .game-info p{min-height:0;font-size:11px}.ev-games .edition-download small{font-size:8px}.ev-frontier-panel{grid-template-columns:1fr}.ev-frontier-panel .sector-chart{height:240px}.ev-chart-readout{grid-template-columns:repeat(2,1fr)}.site-footer{grid-template-columns:1fr;padding:14px}.site-footer p{grid-column:auto;grid-row:auto}.site-footer .brand-logo{width:180px}.site-footer .copyright{justify-self:start}}
 @media(prefers-reduced-motion:reduce){.ev-shell-header *,.ev-page-frame *{animation:none!important;transition:none!important}}
+
+
+/* Reference-image finishing pass: game artwork in the masthead and sharper alloy framing. */
+.ev-masthead{
+ background-image:linear-gradient(90deg,rgba(1,8,20,.10),rgba(1,8,20,.16)),url("assets/game-nova.svg");
+ background-size:cover;
+ background-position:center 48%;
+ border-bottom:3px solid #72b7ed;
+}
+.masthead-planet,.masthead-stars{display:none}
+.masthead-ship{display:none}
+.masthead-logo{width:min(54%,760px);height:96%;filter:drop-shadow(0 5px 9px #000)}
+.ev-shell-header{border:5px solid #315f8b;border-bottom:0;box-shadow:0 0 25px rgba(28,142,255,.42),inset 0 0 0 2px #a3d5ff}
+.ev-nav{padding:5px;background:linear-gradient(180deg,#8abde6,#173f68 18%,#06152a 80%,#6e9fc8);border:2px solid #9ccfff;clip-path:polygon(1.4% 0,98.6% 0,100% 50%,98.6% 100%,1.4% 100%,0 50%)}
+.ev-nav a{position:relative;border:1px solid #4b9fe1;box-shadow:inset 0 0 8px rgba(60,164,255,.24),0 1px 3px #000;clip-path:polygon(5% 0,95% 0,100% 50%,95% 100%,5% 100%,0 50%)}
+.ev-nav a.active{background:linear-gradient(#ffdb53,#95610a 48%,#2a2340);border-color:#ffe36b;color:#fff4b1}
+.ev-page-frame{position:relative;border:5px solid #5689b6;outline:1px solid #b4dcf7;outline-offset:-8px;background:linear-gradient(135deg,#5689b6 0,#102e50 5%,#06162b 12%,#06162b 88%,#1a4268 95%,#6d9dc4 100%);box-shadow:0 0 25px rgba(28,142,255,.42),inset 0 0 0 2px #b1d8f2}
+.ev-panel-title{border-radius:0;clip-path:polygon(2% 0,100% 0,100% 70%,97% 100%,0 100%,0 25%);padding-left:22px}
+.ev-games{border:2px solid #4e95ca;box-shadow:0 0 10px rgba(46,156,255,.25),inset 0 0 0 2px #0b2948}
+.ev-games .game-card{border:1px solid #4485b9;box-shadow:inset 0 0 0 2px rgba(131,195,239,.12),0 0 7px rgba(18,130,224,.22)}
+.ev-games .game-art{border-bottom:2px solid #387fb5}
+.ev-games .card-link{border-radius:7px;min-height:42px;font-size:clamp(11px,1.15vw,15px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 10px rgba(62,255,30,.25)}
+.ev-frontier-panel{border:3px solid #568fbd;border-radius:0;box-shadow:inset 0 0 0 2px #b6dcf5,0 0 10px rgba(31,143,255,.28)}
+.site-footer{border:5px solid #5689b6;outline:1px solid #b4dcf7;outline-offset:-8px;background:linear-gradient(90deg,#020b19,#061a32 48%,#020b19);box-shadow:0 0 20px rgba(28,142,255,.32)}
+@media(max-width:600px){.masthead-logo{width:76%}.ev-nav{clip-path:none}.ev-nav a{clip-path:none}.ev-page-frame{outline-offset:-6px}}
