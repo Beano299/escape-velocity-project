@@ -547,3 +547,16 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .ev-dashboard-main>#games.ev-games{display:block!important;position:relative!important;inset:auto!important;float:none!important;clear:both!important;width:100%!important;height:auto!important;min-height:0!important;transform:none!important;margin:0!important;}
 .ev-dashboard-main>#games.ev-games>.ev-panel-title{display:block!important;position:relative!important;inset:auto!important;margin:0!important;}
 @media(max-width:600px){.ev-dashboard-main>.ev-welcome{margin-bottom:34px!important;padding:0 7px 22px!important;}}
+
+
+/* Keep the masthead artwork behind the navigation on compact screens. */
+.ev-masthead{isolation:isolate;overflow:hidden;}
+.masthead-logo{z-index:1!important;max-height:100%;}
+.ev-nav{position:relative;z-index:2;}
+.masthead-logo img{display:block;max-height:100%;object-fit:contain;}
+@media(max-width:600px){
+  .ev-masthead{height:142px;}
+  .masthead-logo{width:min(78%,340px);height:100%;}
+  .masthead-logo img{width:100%;height:100%;object-fit:contain;}
+  .ev-nav{z-index:2;}
+}
