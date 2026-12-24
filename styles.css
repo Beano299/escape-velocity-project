@@ -495,3 +495,46 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .ev-welcome p{position:relative;line-height:1.5;margin:0}
 .ev-dashboard-main>.ev-games{margin:0;}
 @media(max-width:600px){.ev-dashboard-main{gap:14px}.ev-welcome{padding:0 7px 14px}.ev-welcome h1{line-height:1.2;margin-bottom:7px}}
+
+
+/* Definitive welcome-to-universe separation; keep the two sections in normal flow. */
+.ev-dashboard-main{
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr);
+  grid-auto-flow:row;
+  align-content:start;
+  align-items:start;
+  row-gap:30px !important;
+  min-width:0;
+}
+.ev-dashboard-main > .ev-welcome{
+  display:flow-root;
+  position:static;
+  float:none;
+  clear:both;
+  height:auto;
+  min-height:0;
+  margin:0 !important;
+  padding:0 18px 24px !important;
+  transform:none;
+  overflow:visible;
+}
+.ev-dashboard-main > #games.ev-games{
+  display:block;
+  position:relative;
+  float:none;
+  clear:both;
+  height:auto;
+  min-height:0;
+  margin:0 !important;
+  transform:none;
+}
+.ev-dashboard-main > #games.ev-games > .ev-panel-title{
+  display:block;
+  position:relative;
+  margin:0;
+}
+@media(max-width:600px){
+  .ev-dashboard-main{row-gap:26px !important}
+  .ev-dashboard-main > .ev-welcome{padding:0 7px 22px !important}
+}
