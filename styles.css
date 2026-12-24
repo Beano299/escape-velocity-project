@@ -119,3 +119,40 @@ h1 em,h2 em{color:#8adcf0}
 .rev-emblem small{display:block;font:700 9px var(--body);letter-spacing:3px;text-align:center;margin-top:12px;color:#b6c9d3}
 @media(max-width:650px){.hero{min-height:710px}.hero:before{inset:10px}.hero-art{opacity:.42;top:45%;right:-20%;width:110%}.hero h1{font-size:clamp(70px,17vw,105px)}}
 @media(prefers-reduced-motion:reduce){.site-starfield{animation:none!important}}
+
+
+/* Frontier flight-deck chart: an in-universe navigation panel between the hero and archive. */
+.flight-deck{position:relative;padding:66px clamp(22px,10vw,160px);background:rgba(5,13,24,.88);border-bottom:1px solid var(--line);overflow:hidden}
+.flight-deck:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 20% 55%,rgba(25,112,151,.18),transparent 48%),radial-gradient(ellipse at 85% 25%,rgba(169,103,61,.1),transparent 42%)}
+.flight-deck-head,.flight-deck-grid{position:relative;z-index:1}
+.flight-deck-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px}
+.flight-deck-head h2{font-size:clamp(42px,5vw,62px)}
+.flight-state{font-size:8px;letter-spacing:1.5px;color:#8ba5b7;padding-bottom:8px}
+.flight-state i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#79d6a6;box-shadow:0 0 10px #79d6a6;margin-right:9px}
+.flight-deck-grid{display:grid;grid-template-columns:1.55fr .75fr;gap:18px}
+.sector-chart{height:310px;position:relative;overflow:hidden;border:1px solid rgba(113,223,242,.23);background:linear-gradient(135deg,rgba(13,34,52,.9),rgba(5,13,24,.95))}
+.chart-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(113,223,242,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(113,223,242,.07) 1px,transparent 1px);background-size:34px 34px;mask-image:radial-gradient(ellipse at center,black,transparent 90%)}
+.chart-orbit{position:absolute;border:1px solid rgba(113,223,242,.12);border-radius:50%;width:64%;height:125%;left:18%;top:-12%;transform:rotate(28deg)}
+.orbit-two{width:82%;height:145%;left:8%;top:-24%;transform:rotate(-35deg);border-color:rgba(244,179,110,.12)}
+.route-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.route-lines path{fill:none;stroke:rgba(113,223,242,.58);stroke-width:1.4;stroke-dasharray:5 7;vector-effect:non-scaling-stroke}
+.system-point{position:absolute;display:flex;flex-direction:column;gap:4px;font-size:9px;letter-spacing:1.2px;color:#d9e9f1;text-shadow:0 1px 6px #06101b}
+.system-point i{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px rgba(113,223,242,.12),0 0 18px var(--cyan);margin-bottom:5px}
+.system-point small{font-size:7px;color:#7894a7}
+.point-a{left:11%;top:65%}.point-b{left:37%;top:23%}.point-c{right:10%;top:49%}
+.point-c i{background:var(--amber);box-shadow:0 0 0 5px rgba(244,179,110,.12),0 0 18px var(--amber)}
+.chart-coordinate{position:absolute;font-size:7px;letter-spacing:1.2px;color:#7894a7}
+.coord-a{left:18px;top:16px}.coord-b{right:18px;bottom:15px;color:var(--cyan)}
+.chart-scan{position:absolute;left:0;right:0;top:-10%;height:1px;background:linear-gradient(90deg,transparent,rgba(113,223,242,.65),transparent);box-shadow:0 0 12px rgba(113,223,242,.5);animation:chart-scan 8s linear infinite}
+@keyframes chart-scan{to{top:110%}}
+.flight-readout{border:1px solid rgba(157,194,218,.16);background:rgba(13,25,41,.78);padding:23px 25px;display:flex;flex-direction:column}
+.readout-top{display:flex;justify-content:space-between;padding-bottom:17px;border-bottom:1px solid var(--line);font-size:8px;letter-spacing:1.5px;color:var(--cyan)}
+.readout-top b{color:#71899b;font-weight:500}
+.readout-row{display:flex;justify-content:space-between;gap:10px;padding:15px 0;border-bottom:1px solid var(--line);font-size:8px;letter-spacing:1px;color:#8ba1b1}
+.readout-row strong{font:700 20px var(--display);color:#e3edf3;white-space:nowrap}
+.readout-row .readout-pending{font:600 9px var(--body);color:var(--amber);letter-spacing:.7px}
+.flight-readout p{font-size:10px;line-height:1.8;color:var(--muted);margin:18px 0}
+.readout-link{display:flex;justify-content:space-between;margin-top:auto;padding-top:13px;border-top:1px solid var(--line);font-size:9px;letter-spacing:1px;font-weight:700;color:var(--cyan)}
+@media(max-width:800px){.flight-deck{padding:58px 24px}.flight-deck-grid{grid-template-columns:1fr}.sector-chart{height:260px}.flight-readout{min-height:280px}}
+@media(max-width:480px){.flight-deck-head{align-items:start;gap:12px;flex-direction:column}.flight-state{padding:0}.sector-chart{height:230px}.system-point{font-size:8px}.flight-readout{padding:20px}}
+@media(prefers-reduced-motion:reduce){.chart-scan{animation:none;top:50%}}
