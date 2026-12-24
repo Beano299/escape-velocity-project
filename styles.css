@@ -297,3 +297,165 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .ev-frontier-panel{border:3px solid #568fbd;border-radius:0;box-shadow:inset 0 0 0 2px #b6dcf5,0 0 10px rgba(31,143,255,.28)}
 .site-footer{border:5px solid #5689b6;outline:1px solid #b4dcf7;outline-offset:-8px;background:linear-gradient(90deg,#020b19,#061a32 48%,#020b19);box-shadow:0 0 20px rgba(28,142,255,.32)}
 @media(max-width:600px){.masthead-logo{width:76%}.ev-nav{clip-path:none}.ev-nav a{clip-path:none}.ev-page-frame{outline-offset:-6px}}
+
+
+/* Unified lower-page alloy panels: carry the homepage's blue-metal language through every section. */
+.ev-page-frame > .ev-about,
+.ev-page-frame > .feature-band,
+.ev-page-frame > .android-section,
+.ev-page-frame > .community-section{
+  position:relative;
+  isolation:isolate;
+  margin-top:16px;
+  padding:clamp(28px,4vw,58px);
+  color:#f4f7fb;
+  background:
+    linear-gradient(135deg,rgba(87,145,190,.22),transparent 18%,transparent 82%,rgba(87,145,190,.18)),
+    linear-gradient(180deg,#0b2039 0%,#06152a 48%,#081a30 100%);
+  border:2px solid #4d83b1;
+  outline:1px solid rgba(177,216,245,.72);
+  outline-offset:-7px;
+  box-shadow:inset 0 0 0 2px rgba(9,35,61,.9),inset 0 12px 28px rgba(48,135,196,.09),0 0 13px rgba(28,142,255,.2);
+}
+.ev-page-frame > .ev-about:before,
+.ev-page-frame > .feature-band:before,
+.ev-page-frame > .android-section:before,
+.ev-page-frame > .community-section:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:7px;
+  pointer-events:none;
+  border:1px solid rgba(91,165,219,.17);
+  background:linear-gradient(110deg,rgba(39,119,180,.06),transparent 45%,rgba(39,119,180,.04));
+}
+.ev-page-frame .section-kicker{
+  color:#7fd8ff;
+  font:bold 10px Arial,sans-serif;
+  letter-spacing:2.4px;
+  text-shadow:0 0 9px rgba(54,171,255,.45);
+}
+.ev-page-frame .ev-about h2,
+.ev-page-frame .feature-copy h2,
+.ev-page-frame .android-copy h2,
+.ev-page-frame .community-layout h2{
+  color:#f5f8fc;
+  font:italic 800 clamp(35px,5vw,66px)/.98 Arial,sans-serif;
+  letter-spacing:.2px;
+  text-shadow:0 2px 5px #000,0 0 15px rgba(38,139,216,.2);
+}
+.ev-page-frame .ev-about h2 em,
+.ev-page-frame .feature-copy h2 em,
+.ev-page-frame .android-copy h2 em,
+.ev-page-frame .community-layout h2 em{
+  color:#ffd02a;
+}
+.ev-page-frame .intro-text,
+.ev-page-frame .feature-copy,
+.ev-page-frame .android-copy,
+.ev-page-frame .community-layout>div{
+  color:#e6edf5;
+}
+.ev-page-frame .intro-text .lead{
+  color:#f0f6fc;
+  font-size:clamp(16px,1.7vw,21px);
+}
+.ev-page-frame .intro-text p:not(.lead),
+.ev-page-frame .feature-copy p,
+.ev-page-frame .android-copy p,
+.ev-page-frame .community-layout p{
+  color:#c3d2e0;
+  font-size:13px;
+  line-height:1.75;
+}
+.ev-page-frame .text-link,
+.ev-page-frame .community-links a{
+  color:#8edbff;
+}
+.ev-page-frame .feature-band{
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  min-height:0;
+}
+.ev-page-frame .feature-graphic{
+  min-height:320px;
+  margin:14px;
+  border:1px solid rgba(86,158,211,.42);
+  background:radial-gradient(circle at 50% 50%,rgba(32,117,170,.34),rgba(3,13,27,.6) 70%);
+  box-shadow:inset 0 0 24px rgba(37,138,202,.12);
+}
+.ev-page-frame .feature-copy{
+  padding:clamp(24px,4vw,52px);
+}
+.ev-page-frame .button-outline{
+  border:1px solid #6ab9ed;
+  border-radius:0;
+  background:linear-gradient(180deg,#174c79,#082344);
+  color:#dff5ff;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 0 10px rgba(38,151,226,.2);
+}
+.ev-page-frame .feature-note{
+  color:#a8bfd2;
+}
+.ev-page-frame .android-section{
+  grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+}
+.ev-page-frame .release-status{
+  max-width:430px;
+  margin-top:22px;
+  padding:14px 16px;
+  border:1px solid rgba(255,202,43,.58);
+  background:linear-gradient(110deg,rgba(88,62,19,.34),rgba(3,14,29,.78));
+  box-shadow:inset 0 0 12px rgba(255,190,30,.06);
+}
+.ev-page-frame .release-status span,
+.ev-page-frame .release-status strong,
+.ev-page-frame .release-status small{display:block}
+.ev-page-frame .release-status span{font-size:8px;font-weight:700;letter-spacing:1.8px;color:#ffcf36}
+.ev-page-frame .release-status strong{margin:5px 0;color:#ffe17b;font:bold 20px Arial}
+.ev-page-frame .release-status small{color:#c4d2df;font-size:10px;line-height:1.55}
+.ev-page-frame .device{
+  border-color:#7fa5c3;
+  box-shadow:0 0 0 2px #1b4265,0 25px 70px rgba(0,0,0,.6),0 0 45px rgba(73,183,216,.2);
+}
+.ev-page-frame .community-section{padding:clamp(28px,4vw,58px)}
+.ev-page-frame .community-links{
+  margin-top:22px;
+  border-top:1px solid rgba(111,181,226,.3);
+}
+.ev-page-frame .community-links a{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  padding:13px 5px;
+  border-bottom:1px solid rgba(111,181,226,.24);
+  font-size:12px;
+}
+.ev-page-frame .community-links a span{
+  color:#ffd02a;
+  font:700 17px Arial;
+}
+.ev-page-frame .community-links a b{margin-left:auto;color:#8edbff}
+.site-footer{
+  margin-top:0;
+  border:5px solid #5689b6;
+  outline:1px solid #b4dcf7;
+  outline-offset:-8px;
+  background:linear-gradient(110deg,#0b2b4b 0%,#06162b 48%,#020b19 100%);
+  box-shadow:0 0 22px rgba(28,142,255,.34),inset 0 0 0 2px rgba(150,204,239,.2);
+}
+.site-footer .brand-logo{filter:drop-shadow(0 2px 5px #000)}
+.site-footer p{color:#c5d4e2}
+.site-footer p a{color:#8edbff}
+.site-footer .copyright{color:#ffd02a}
+@media(max-width:850px){
+  .ev-page-frame > .ev-about,.ev-page-frame > .feature-band,.ev-page-frame > .android-section,.ev-page-frame > .community-section{padding:30px 24px}
+}
+@media(max-width:600px){
+  .ev-page-frame > .ev-about,.ev-page-frame > .feature-band,.ev-page-frame > .android-section,.ev-page-frame > .community-section{margin-top:10px;padding:24px 16px}
+  .ev-page-frame .feature-band,.ev-page-frame .android-section{grid-template-columns:1fr}
+  .ev-page-frame .feature-graphic{min-height:220px;margin:4px 0 18px}
+  .ev-page-frame .feature-copy{padding:8px 4px 4px}
+  .ev-page-frame .device-art{min-height:350px}
+  .ev-page-frame .community-layout{grid-template-columns:1fr;gap:20px}
+  .site-footer{margin-top:0}
+}
