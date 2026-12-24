@@ -486,3 +486,12 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .site-footer{margin-top:12px;border-width:6px;box-shadow:0 0 24px rgba(28,142,255,.4),inset 0 0 0 2px #b5ddf7}
 @media(max-width:850px){.ev-masthead{height:clamp(165px,24vw,220px)}}
 @media(max-width:600px){.ev-shell-header{padding:0 4px;border-width:3px}.ev-masthead{height:142px;background-position:center 48%}.masthead-logo{width:78%}.ev-nav a{min-height:38px}.ev-page-frame{padding:7px;border-width:3px}.ev-welcome{padding:0 7px 10px}.ev-welcome h1{font-size:29px}.ev-welcome p{font-size:12px}.ev-games .game-art{height:105px}.ev-games .game-info p{font-size:10px}.site-footer{margin-top:8px}}
+
+
+/* Fix welcome heading collision with the universe selector below it. */
+.ev-dashboard-main{display:flex;flex-direction:column;min-width:0;gap:18px}
+.ev-welcome{position:relative;z-index:1;display:flow-root;margin:0 0 2px;padding:0 18px 18px;}
+.ev-welcome h1{display:block;position:relative;line-height:1.18;margin:0 0 8px;overflow-wrap:anywhere}
+.ev-welcome p{position:relative;line-height:1.5;margin:0}
+.ev-dashboard-main>.ev-games{margin:0;}
+@media(max-width:600px){.ev-dashboard-main{gap:14px}.ev-welcome{padding:0 7px 14px}.ev-welcome h1{line-height:1.2;margin-bottom:7px}}
